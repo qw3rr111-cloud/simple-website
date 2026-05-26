@@ -1,1 +1,1 @@
-# simple-website
+cd simple-website
